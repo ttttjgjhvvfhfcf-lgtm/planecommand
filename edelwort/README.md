@@ -18,7 +18,10 @@ Ein tägliches Wortspiel im Stil von Krillion: Sieben Aufgaben, 25 Sekunden pro 
 | Gold    | 1 von 1 Mio. bis 1 von 10 Mio.     | 75–89  |
 | Diamant | seltener als 1 von 10 Mio.         | 90–100 |
 
-- Jeder Punkt entspricht 10 m Tiefe. Das Maximum sind 700 Punkte und 7.000 m.
+- Jeder Punkt entspricht 10 m Tiefe. Das Maximum sind 700 Punkte und 7.000 m. Oben im Bild sinkt dabei ein Tauchboot: Mit jeder Antwort geht es tiefer, das Wasser wird dunkler, in der Tiefe geht der Scheinwerfer an, und am Ende läuft die ganze Fahrt noch einmal ab. Wer im Betriebssystem „Bewegung reduzieren“ eingestellt hat, sieht die Werte ohne Animation.
+- **Runde beenden** bricht die Runde ab (zur Sicherheit zweimal tippen). In der Tages- und in der Übungsrunde zählen die übrigen Aufgaben dann 0 Punkte.
+- **Unendlich-Modus:** immer neue Aufgaben, bis du die Runde beendest oder dreimal hintereinander nichts findest. Er zählt nicht für Serie und Statistik der Tagesrunde. Gespeichert wird nur der Rekord.
+- **Darstellung:** Das Symbol oben rechts wechselt zwischen automatisch (folgt dem System), hell und dunkel und merkt sich die Wahl.
 - Spielstand, Statistik und Serie liegen im `localStorage` des Browsers. Übungsrunden (zufällige Aufgaben) zählen nicht für die Statistik. Unter „Statistik“ lässt sich der Spielstand löschen, etwa um das Tagesrätsel noch einmal zu testen.
 
 ## Neu bauen
