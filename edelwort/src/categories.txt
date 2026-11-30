@@ -1,0 +1,491 @@
+# Handgepflegte Kategorien für Edelwort.
+#
+# Aufbau:  @id | Name | Artikel-Phrase ("Nenne <Phrase>")
+# Danach kommen die Einträge, durch Kommas oder Zeilenumbrüche getrennt.
+#   Eintrag=Alias=Alias   zusätzliche gültige Schreibweisen
+#   Eintrag^2.1           Seltenheit von Hand setzen (Zipf-Wert), wenn die Textdaten irreführen
+# Unterkategorien:  > id | Name | Phrase   (Einträge darunter gehören zur Unterkategorie UND zur Oberkategorie)
+#                    >                    (beendet die Unterkategorie)
+# Beugungsformen (Mehrzahl, Genitiv ...) ergänzt build.py automatisch aus dem Wörterbuch.
+# Zeilen mit # sind Kommentare.
+
+@tiere | Tiere | ein Tier
+> saeugetiere | Säugetiere | ein Säugetier
+Hund, Katze, Pferd, Esel, Kuh, Rind, Stier, Ochse, Kalb, Schwein, Ferkel, Wildschwein, Schaf, Lamm, Ziege, Steinbock, Gämse, Reh, Hirsch
+Rothirsch, Damhirsch, Sikahirsch, Elch, Rentier, Karibu, Wapiti, Mufflon, Antilope, Gazelle, Gnu, Zebra, Giraffe, Okapi, Nashorn
+Breitmaulnashorn, Spitzmaulnashorn, Nilpferd=Flusspferd, Elefant, Mammut, Tapir, Kamel, Dromedar, Trampeltier, Lama, Alpaka, Guanako
+Vikunja, Bison, Büffel, Wasserbüffel, Yak, Zebu, Auerochse, Wisent, Moschusochse, Springbock, Impala, Kudu, Oryx, Elenantilope
+Wasserbock, Gerenuk, Dikdik, Saiga, Muntjak, Pudu, Gepard, Leopard, Jaguar, Puma, Panther, Luchs, Wildkatze, Tiger, Löwe, Ozelot
+Serval, Karakal, Manul, Schneeleopard, Nebelparder, Hyäne, Erdwolf, Wolf, Fuchs, Rotfuchs, Polarfuchs, Fennek, Schakal, Kojote
+Marderhund, Dingo, Waschbär, Nasenbär, Katzenbär, Panda, Bär, Braunbär, Eisbär, Schwarzbär, Grizzlybär, Brillenbär, Lippenbär
+Malaienbär, Koala, Ameisenbär, Faultier, Gürteltier, Schuppentier, Pangolin, Erdferkel, Känguru=Känguruh, Wallaby, Wombat, Opossum
+Beutelratte, Beutelmarder, Beutelteufel, Quokka, Numbat, Schnabeltier, Ameisenigel, Igel, Maulwurf, Spitzmaus, Fledermaus
+Flughund, Hase, Feldhase, Kaninchen, Pfeifhase, Maus, Hausmaus, Feldmaus, Waldmaus, Ratte, Wanderratte, Hamster, Goldhamster
+Feldhamster, Meerschweinchen, Biber, Bisamratte, Nutria, Wasserschwein=Capybara, Stachelschwein, Chinchilla, Eichhörnchen
+Murmeltier, Präriehund, Streifenhörnchen, Siebenschläfer, Haselmaus, Gartenschläfer, Bilch, Lemming, Wühlmaus, Rötelmaus
+Schermaus, Rennmaus, Degu, Aguti, Mara, Nacktmull, Ziesel, Mungo, Erdmännchen, Frettchen, Iltis, Marder, Steinmarder
+Baummarder, Zobel, Wiesel, Hermelin, Mauswiesel, Nerz, Otter, Fischotter, Seeotter, Dachs, Vielfraß, Skunk=Stinktier
+Honigdachs, Binturong, Fossa, Ginsterkatze, Zibetkatze, Robbe, Seehund, Kegelrobbe, Seelöwe, Walross, Seebär, See-Elefant
+Delfin=Delphin, Tümmler, Schweinswal, Orca, Schwertwal, Pottwal, Blauwal, Buckelwal, Finnwal, Grindwal, Beluga, Narwal, Wal
+Seekuh, Manati, Dugong, Affe, Schimpanse, Bonobo, Gorilla, Orang-Utan, Gibbon, Siamang, Pavian, Mandrill, Makake, Rhesusaffe
+Langur, Rüsselaffe, Brüllaffe, Kapuzineraffe, Totenkopfaffe, Spinnenaffe, Krallenaffe, Löwenäffchen, Lemur, Katta, Fingertier
+Lori, Plumplori, Koboldmaki, Schliefer=Klippschliefer
+> voegel | Vögel | einen Vogel
+Adler, Steinadler, Seeadler, Fischadler, Bussard, Mäusebussard, Falke, Wanderfalke, Turmfalke, Habicht, Sperber, Milan, Rotmilan
+Schwarzmilan, Weihe, Rohrweihe, Kornweihe, Wiesenweihe, Geier, Gänsegeier, Bartgeier, Mönchsgeier, Kondor, Uhu, Eule, Waldohreule
+Sumpfohreule, Schleiereule, Waldkauz, Steinkauz, Raufußkauz, Sperlingskauz, Rabe, Kolkrabe, Krähe, Rabenkrähe, Nebelkrähe
+Saatkrähe, Dohle, Elster, Eichelhäher, Häher, Tannenhäher, Star, Amsel, Drossel, Singdrossel, Rotdrossel, Wacholderdrossel
+Misteldrossel, Rotkehlchen, Nachtigall, Blaukehlchen, Rotschwanz, Gartenrotschwanz, Hausrotschwanz, Braunkehlchen
+Schwarzkehlchen, Steinschmätzer, Zaunkönig, Heckenbraunelle, Meise, Kohlmeise, Blaumeise, Tannenmeise, Haubenmeise, Sumpfmeise
+Weidenmeise, Schwanzmeise, Beutelmeise, Kleiber, Baumläufer, Waldbaumläufer, Gartenbaumläufer, Specht, Buntspecht, Grünspecht
+Grauspecht, Schwarzspecht, Mittelspecht, Kleinspecht, Wendehals, Kuckuck, Wiedehopf, Eisvogel, Bienenfresser, Blauracke
+Mauersegler, Schwalbe, Rauchschwalbe, Mehlschwalbe, Uferschwalbe, Lerche, Feldlerche, Heidelerche, Haubenlerche, Pieper
+Baumpieper, Wiesenpieper, Bachstelze, Schafstelze, Gebirgsstelze, Wasseramsel, Fink, Buchfink, Bergfink, Grünfink, Stieglitz
+Distelfink, Zeisig, Erlenzeisig, Birkenzeisig, Hänfling, Girlitz, Gimpel, Dompfaff, Kernbeißer, Kreuzschnabel, Ammer, Goldammer
+Rohrammer, Grauammer, Spatz, Sperling, Haussperling, Feldsperling, Taube, Ringeltaube, Hohltaube, Turteltaube, Türkentaube
+Fasan, Rebhuhn, Wachtel, Auerhuhn, Birkhuhn, Haselhuhn, Schneehuhn, Truthahn, Pute, Huhn, Hahn, Henne, Küken, Perlhuhn, Pfau
+Gans, Graugans, Saatgans, Blässgans, Nilgans, Kanadagans, Ringelgans, Brandgans, Schwan, Höckerschwan, Singschwan, Zwergschwan
+Trauerschwan, Ente, Stockente, Krickente, Pfeifente, Knäkente, Schnatterente, Spießente, Löffelente, Eiderente, Reiherente
+Tafelente, Moorente, Brautente, Mandarinente, Gänsesäger, Zwergsäger, Zwergtaucher, Haubentaucher, Eistaucher, Prachttaucher
+Kormoran, Basstölpel, Pelikan, Fregattvogel, Albatros, Sturmschwalbe, Eissturmvogel, Möwe, Silbermöwe, Lachmöwe, Sturmmöwe
+Heringsmöwe, Mantelmöwe, Dreizehenmöwe, Seeschwalbe, Flussseeschwalbe, Küstenseeschwalbe, Raubmöwe, Papageitaucher
+Trottellumme, Tordalk, Gryllteiste, Pinguin, Kaiserpinguin, Königspinguin, Eselspinguin, Adeliepinguin, Zwergpinguin, Storch
+Weißstorch, Schwarzstorch, Marabu, Reiher, Graureiher, Silberreiher, Purpurreiher, Seidenreiher, Kuhreiher, Nachtreiher
+Rohrdommel, Zwergdommel, Löffler, Ibis, Sichler, Flamingo, Kranich, Kronenkranich, Trappe, Kiebitz, Regenpfeifer
+Goldregenpfeifer, Flussregenpfeifer, Austernfischer, Säbelschnäbler, Stelzenläufer, Brachvogel, Uferschnepfe, Pfuhlschnepfe
+Bekassine, Waldschnepfe, Schnepfe, Strandläufer, Alpenstrandläufer, Kampfläufer, Rotschenkel, Grünschenkel, Flussuferläufer
+Steinwälzer, Blässhuhn, Teichhuhn, Wasserralle, Wachtelkönig, Strauß, Nandu, Emu, Kasuar, Kiwi, Kakapo, Kea, Papagei, Ara
+Wellensittich, Nymphensittich, Sittich, Kakadu, Graupapagei, Amazone, Tukan, Kolibri, Nashornvogel, Paradiesvogel
+Laubenvogel, Leierschwanz, Sekretär, Schuhschnabel, Hammerkopf, Hoatzin, Rennkuckuck, Webervogel, Kardinal, Spottdrossel
+> fische | Fische | einen Fisch
+Hecht, Zander, Barsch, Flussbarsch, Forelle, Bachforelle, Regenbogenforelle, Lachs, Saibling, Äsche, Huchen, Karpfen, Schleie
+Brasse, Rotauge, Plötze, Rotfeder, Döbel, Aitel, Barbe, Gründling, Ukelei, Stichling, Aal, Wels, Quappe, Kaulbarsch, Koppe
+Neunauge, Stör, Hering, Sprotte, Sardine, Sardelle, Anchovis, Makrele, Thunfisch, Bonito, Schwertfisch, Marlin, Segelfisch
+Dorsch, Kabeljau, Schellfisch, Seelachs, Köhler, Pollack, Wittling, Seehecht, Heilbutt, Scholle, Flunder, Seezunge, Steinbutt
+Rotbarsch, Seeteufel, Meerbarbe, Wolfsbarsch, Dorade, Goldbrasse, Zackenbarsch, Barrakuda, Hai=Haifisch, Hammerhai, Tigerhai, Walhai
+Riesenhai, Heringshai, Dornhai, Katzenhai, Engelhai, Rochen, Manta, Stechrochen, Zitterrochen, Sägefisch, Kugelfisch
+Igelfisch, Mondfisch, Drückerfisch, Papageienfisch, Doktorfisch, Clownfisch, Anemonenfisch, Kaiserfisch, Falterfisch
+Seepferdchen, Seenadel, Piranha, Neonfisch, Guppy, Skalar, Diskusfisch, Schwertträger, Platy, Molly, Kampffisch, Antennenwels
+Zebrafisch, Goldfisch, Koi, Lungenfisch, Quastenflosser, Zitteraal, Muräne, Meeraal, Mondfisch, Petermännchen, Knurrhahn
+Seewolf, Lumb, Sandaal, Grundel, Schmerle, Elritze, Moderlieschen, Bitterling, Zope, Zährte, Nase, Hasel, Rapfen, Güster
+> reptilien | Reptilien & Amphibien | ein Reptil oder Amphibium
+Schildkröte, Landschildkröte, Meeresschildkröte, Sumpfschildkröte, Riesenschildkröte, Eidechse, Zauneidechse, Mauereidechse
+Blindschleiche, Waran, Komodowaran, Leguan, Meerechse, Chamäleon, Gecko, Agame, Bartagame, Krokodil, Alligator, Kaiman
+Gavial, Schlange, Ringelnatter, Kreuzotter, Schlingnatter, Äskulapnatter, Viper, Klapperschlange, Kobra, Königskobra, Mamba
+Python, Boa, Anakonda, Korallenschlange, Kettennatter, Taipan, Seeschlange, Frosch, Grasfrosch, Wasserfrosch, Laubfrosch
+Pfeilgiftfrosch, Ochsenfrosch, Kröte, Erdkröte, Wechselkröte, Kreuzkröte, Unke, Gelbbauchunke, Salamander, Feuersalamander
+Molch, Kammmolch, Teichmolch, Bergmolch, Axolotl, Olm, Riesensalamander, Brückenechse, Skink, Krustenechse, Basilisk
+Gürtelschweif, Stachelechse, Krötenechse, Hornviper, Sandviper, Puffotter, Speikobra, Sandboa, Tigerpython, Netzpython
+> insekten | Insekten & Spinnentiere | ein Insekt oder Spinnentier
+Ameise, Waldameise, Biene, Honigbiene, Wildbiene, Hummel, Wespe, Hornisse, Fliege, Stubenfliege, Schmeißfliege, Stechmücke
+Mücke, Schnake, Bremse, Fruchtfliege, Schwebfliege, Floh, Laus, Kopflaus, Wanze, Bettwanze, Zikade, Blattlaus, Schmetterling
+Falter, Tagpfauenauge, Admiral, Zitronenfalter, Kohlweißling, Schwalbenschwanz, Distelfalter, Kaisermantel, Aurorafalter
+Bläuling, Nachtfalter, Motte, Kleidermotte, Schabe, Kakerlake, Küchenschabe, Libelle, Eintagsfliege, Köcherfliege
+Heuschrecke, Grashüpfer, Grille, Heimchen, Maulwurfsgrille, Gottesanbeterin, Stabschrecke, Gespenstschrecke, Käfer
+Marienkäfer, Maikäfer, Mistkäfer, Hirschkäfer, Nashornkäfer, Rosenkäfer, Goldkäfer, Borkenkäfer, Kartoffelkäfer, Prachtkäfer
+Bockkäfer, Laufkäfer, Rüsselkäfer, Leuchtkäfer, Glühwürmchen, Ohrwurm, Silberfischchen, Termite, Ameisenlöwe, Florfliege
+Spinne, Kreuzspinne, Hauswinkelspinne, Tarantel, Vogelspinne, Wolfsspinne, Springspinne, Krabbenspinne, Weberknecht
+Skorpion, Zecke, Milbe, Wasserläufer, Rückenschwimmer, Gelbrandkäfer, Taumelkäfer, Blattwespe, Gallwespe, Schlupfwespe
+Zuckmücke, Gnitze, Dasselfliege, Tsetsefliege, Heerwurm, Totenkopfschwärmer, Taubenschwänzchen, Nachtpfauenauge
+>
+# Krebstiere, Weichtiere und andere
+Krebs, Flusskrebs, Hummer, Languste, Garnele, Krabbe, Strandkrabbe, Taschenkrebs, Einsiedlerkrebs, Seespinne, Wollhandkrabbe
+Assel, Kellerassel, Wasserfloh, Seepocke, Entenmuschel, Tausendfüßer, Hundertfüßer, Steinläufer, Schnecke, Weinbergschnecke
+Nacktschnecke, Wegschnecke, Posthornschnecke, Muschel, Miesmuschel, Auster, Jakobsmuschel, Herzmuschel, Teichmuschel
+Perlmuschel, Tintenfisch, Krake, Oktopus, Kalmar, Sepia, Nautilus, Qualle, Feuerqualle, Seeanemone, Koralle, Seestern, Seeigel
+Seegurke, Schwamm, Regenwurm, Egel, Blutegel, Bandwurm, Spulwurm, Planarie, Seelilie, Seescheide, Krill, Plankton
+# Urzeit
+Dodo, Säbelzahntiger, Tyrannosaurus, Triceratops, Stegosaurus, Velociraptor, Diplodocus, Brachiosaurus, Archaeopteryx
+Pteranodon, Ichthyosaurus, Dinosaurier, Iguanodon, Allosaurus, Mastodon, Trilobit, Ammonit
+
+> haustiere | Haus- & Nutztiere | ein Haus- oder Nutztier
+Hund, Katze, Pferd, Esel, Kuh, Rind, Stier, Ochse, Kalb, Schwein, Ferkel, Schaf, Lamm, Ziege, Huhn, Hahn, Henne, Küken, Gans, Ente
+Truthahn, Pute, Taube, Kaninchen, Zwergkaninchen, Hamster, Meerschweinchen, Wellensittich, Kanarienvogel, Goldfisch, Frettchen
+Lama, Alpaka, Maultier, Maulesel, Wasserbüffel, Yak, Zebu, Rennmaus, Chinchilla, Degu, Zebrafink, Nymphensittich, Papagei, Kater
+Welpe, Kätzchen, Fohlen, Hengst, Stute, Eber, Sau, Bulle, Widder, Bock, Zicklein, Dackel, Pudel, Schäferhund, Labrador, Dalmatiner
+Mops, Boxer, Dobermann, Rottweiler, Spitz, Terrier, Collie, Husky, Bernhardiner, Pinscher, Windhund, Jagdhund, Siamkatze
+Perserkatze, Haflinger, Araber, Shetlandpony, Pony, Koi, Axolotl, Schildkröte, Bartagame, Pfau, Perlhuhn, Strauß
+>
+
+@laender | Länder | ein Land
+Afghanistan, Ägypten, Albanien, Algerien, Andorra, Angola, Antigua und Barbuda=Antigua=Barbuda, Äquatorialguinea, Argentinien
+Armenien, Aserbaidschan, Äthiopien, Australien, Bahamas, Bahrain, Bangladesch, Barbados, Belarus=Weißrussland, Belgien, Belize
+Benin, Bhutan, Bolivien, Bosnien und Herzegowina=Bosnien=Herzegowina, Botswana, Brasilien, Brunei, Bulgarien, Burkina Faso
+Burundi, Chile, China, Costa Rica, Dänemark, Deutschland, Dominica, Dominikanische Republik, Dschibuti, Ecuador, El Salvador
+Elfenbeinküste=Côte d'Ivoire, Eritrea, Estland, Eswatini=Swasiland, Fidschi, Finnland, Frankreich, Gabun, Gambia, Georgien
+Ghana, Grenada, Griechenland, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Indien, Indonesien, Irak, Iran
+Irland, Island, Israel, Italien, Jamaika, Japan, Jemen, Jordanien, Kambodscha, Kamerun, Kanada, Kap Verde, Kasachstan, Katar
+Kenia, Kirgisistan, Kiribati, Kolumbien, Komoren, Kongo, Kosovo, Kroatien, Kuba, Kuwait, Laos, Lesotho, Lettland, Libanon
+Liberia, Libyen, Liechtenstein, Litauen, Luxemburg, Madagaskar, Malawi, Malaysia, Malediven, Mali, Malta, Marokko
+Marshallinseln, Mauretanien, Mauritius, Mexiko, Mikronesien, Moldau=Moldawien, Monaco, Mongolei, Montenegro, Mosambik
+Myanmar=Birma, Namibia, Nauru, Nepal, Neuseeland, Nicaragua, Niederlande=Holland, Niger, Nigeria, Nordkorea
+Nordmazedonien=Mazedonien, Norwegen, Oman, Österreich, Osttimor=Timor-Leste, Pakistan, Palau, Panama, Papua-Neuguinea
+Paraguay, Peru, Philippinen, Polen, Portugal, Ruanda, Rumänien, Russland, Salomonen, Sambia, Samoa, San Marino
+São Tomé und Príncipe=Sao Tome, Saudi-Arabien, Schweden, Schweiz, Senegal, Serbien, Seychellen, Sierra Leone, Simbabwe
+Singapur, Slowakei, Slowenien, Somalia, Spanien, Sri Lanka, St. Kitts und Nevis, St. Lucia, Südafrika, Sudan, Südkorea
+Südsudan, Suriname, Syrien, Tadschikistan, Tansania, Thailand, Togo, Tonga, Trinidad und Tobago, Tschad, Tschechien=Tschechei
+Tunesien, Türkei, Turkmenistan, Tuvalu, Uganda, Ukraine, Ungarn, Uruguay, USA=Vereinigte Staaten=Amerika, Usbekistan, Vanuatu
+Vatikanstadt=Vatikan, Venezuela, Vereinigte Arabische Emirate=Emirate, Vereinigtes Königreich=Großbritannien
+Vietnam, Zentralafrikanische Republik, Zypern, Taiwan, Palästina, England, Schottland, Wales, Nordirland
+
+@hauptstaedte | Hauptstädte | eine Hauptstadt
+Berlin, Paris, London, Rom, Madrid, Lissabon, Wien, Bern, Brüssel, Amsterdam, Luxemburg, Kopenhagen, Oslo, Stockholm
+Helsinki, Reykjavik, Dublin, Warschau, Prag, Bratislava, Budapest, Ljubljana, Zagreb, Sarajevo, Belgrad, Podgorica, Skopje
+Tirana, Athen, Sofia, Bukarest, Chisinau, Kiew=Kyjiw, Minsk, Vilnius, Riga, Tallinn, Moskau, Valletta, Nikosia, Ankara
+Tiflis=Tbilissi, Eriwan, Baku, Astana, Taschkent, Aschgabat, Duschanbe, Bischkek, Teheran, Bagdad, Damaskus, Beirut
+Jerusalem, Amman, Riad, Doha, Abu Dhabi, Maskat, Sanaa, Manama, Kabul, Islamabad, Neu-Delhi=Delhi, Kathmandu, Thimphu
+Dhaka, Colombo, Malé, Peking, Tokio, Seoul, Pjöngjang, Ulan-Bator=Ulaanbaatar, Taipeh, Hanoi, Vientiane, Phnom Penh
+Bangkok, Naypyidaw, Kuala Lumpur, Singapur, Jakarta, Dili, Manila, Canberra, Wellington, Port Moresby, Suva, Apia
+Nuku'alofa, Port Vila, Honiara, Tarawa, Majuro, Palikir, Funafuti, Yaren, Washington, Ottawa, Mexiko-Stadt, Havanna
+Kingston, Port-au-Prince, Santo Domingo, Nassau, Bridgetown, Port of Spain, Castries, Kingstown, Roseau, Basseterre
+Guatemala-Stadt, San Salvador, Tegucigalpa, Managua, San José, Panama-Stadt, Bogotá, Caracas, Georgetown, Paramaribo
+Quito, Lima, La Paz, Sucre, Brasília, Asunción, Montevideo, Buenos Aires, Santiago, Kairo, Tripolis, Tunis, Algier, Rabat
+Nouakchott, Dakar, Banjul, Bissau, Conakry, Freetown, Monrovia, Yamoussoukro, Accra, Lomé, Porto-Novo, Abuja, Niamey
+Ouagadougou, Bamako, N'Djamena, Khartum, Juba, Asmara, Dschibuti, Addis Abeba, Mogadischu, Nairobi, Kampala, Kigali
+Bujumbura, Dodoma, Lusaka, Lilongwe, Maputo, Harare, Gaborone, Windhuk, Pretoria, Maseru, Mbabane, Antananarivo
+Port Louis, Victoria, Moroni, Luanda, Kinshasa, Brazzaville, Libreville, Malabo, Yaoundé, Bangui, Praia, Vaduz, Monaco
+San Marino, Andorra la Vella, Pristina, Bridgetown, Sri Jayawardenepura Kotte, Bandar Seri Begawan, Kuwait-Stadt
+
+@obst | Obst & Gemüse | eine Obst- oder Gemüsesorte
+> frucht | Obst | eine Obstsorte
+Apfel, Birne, Kirsche, Pflaume, Zwetschge, Mirabelle, Reneklode, Pfirsich, Nektarine, Aprikose=Marille, Quitte, Mispel, Feige
+Dattel, Weintraube=Traube, Rosine, Erdbeere, Himbeere, Brombeere, Heidelbeere=Blaubeere, Johannisbeere, Stachelbeere
+Preiselbeere, Cranberry, Holunder, Hagebutte, Sanddorn, Schlehe, Aronia, Maulbeere, Kiwi, Banane, Ananas, Mango, Papaya, Guave
+Passionsfrucht=Maracuja, Litschi, Rambutan, Drachenfrucht=Pitaya, Kaktusfeige, Sternfrucht=Karambole, Granatapfel, Kaki
+Sharonfrucht, Orange, Apfelsine, Mandarine, Clementine, Satsuma, Zitrone, Limette, Grapefruit, Pampelmuse, Pomelo, Bergamotte
+Kumquat, Melone, Wassermelone, Honigmelone, Netzmelone, Avocado, Kokosnuss=Kokos, Tamarinde, Jackfrucht, Durian, Mangostan
+Feijoa, Physalis, Kapstachelbeere, Wollmispel, Nashi, Cherimoya, Acerola, Baobab, Olive, Zuckerrohr, Weichsel, Sauerkirsche
+Boysenbeere, Moosbeere, Rauschbeere, Kornelkirsche, Felsenbirne, Mehlbeere, Eberesche, Berberitze, Kiwano, Salak
+> nuesse | Nüsse & Samen | eine Nuss oder einen Samen
+Haselnuss, Walnuss, Mandel, Pistazie, Cashew, Erdnuss, Paranuss, Macadamia, Pekannuss, Kastanie, Marone, Esskastanie
+Pinienkern, Sonnenblumenkern, Kürbiskern, Sesam, Leinsamen, Mohn, Chiasamen, Kokosnuss
+> gemuese | Gemüse | eine Gemüsesorte
+Kartoffel, Tomate, Gurke, Salatgurke, Paprika, Zucchini, Kürbis, Aubergine, Karotte=Möhre, Mohrrübe, Pastinake
+Petersilienwurzel, Sellerie, Knollensellerie, Stangensellerie, Fenchel, Kohlrabi, Radieschen, Rettich, Meerrettich, Rote Bete
+Rübe, Steckrübe, Kohlrübe, Topinambur, Süßkartoffel, Maniok, Yams, Zwiebel, Schalotte, Knoblauch, Lauch=Porree
+Frühlingszwiebel, Schnittlauch, Spinat, Mangold, Salat, Kopfsalat, Eisbergsalat, Feldsalat, Rucola, Endivie, Chicorée
+Radicchio, Lollo Rosso, Eichblattsalat, Kresse, Brunnenkresse, Weißkohl, Rotkohl, Wirsing, Grünkohl, Spitzkohl, Kohl, Blumenkohl
+Brokkoli, Romanesco, Rosenkohl, Chinakohl, Pak Choi, Spargel, Artischocke, Okra, Mais, Zuckermais, Erbse, Zuckerschote
+Kichererbse, Linse, Bohne, Gartenbohne, Saubohne, Dicke Bohne, Prinzessbohne, Sojabohne, Kidneybohne, Rhabarber, Champignon
+Pfifferling, Steinpilz, Austernpilz, Shiitake, Trüffel, Morchel, Rübstiel, Mairübe, Schwarzwurzel, Pastinake, Zichorie
+Chili, Peperoni, Jalapeño, Mangold, Haferwurz, Löwenzahn, Sauerampfer, Portulak, Queller, Gemüsefenchel, Zuckerhut
+
+@berufe | Berufe | einen Beruf
+Bäcker, Fleischer=Metzger, Schlachter, Koch=Köchin, Kellner, Kassierer, Verkäufer, Kaufmann, Buchhalter, Bankkaufmann, Steuerberater
+Wirtschaftsprüfer, Anwalt=Rechtsanwalt=Anwältin=Rechtsanwältin, Richter, Staatsanwalt, Notar, Polizist, Soldat, Feuerwehrmann, Zöllner, Detektiv
+Lehrer, Professor, Dozent, Erzieher, Schulleiter, Arzt=Ärztin, Chirurg, Zahnarzt, Tierarzt, Apotheker, Krankenpfleger=Krankenschwester, Hebamme
+Physiotherapeut, Psychologe, Psychiater, Heilpraktiker, Optiker, Augenoptiker, Akustiker, Zahntechniker, Masseur, Sanitäter
+Notarzt, Pfleger, Altenpfleger, Logopäde, Ergotherapeut, Ingenieur, Techniker, Mechaniker, Mechatroniker, Elektriker
+Elektroniker, Installateur, Klempner, Schlosser, Schmied, Hufschmied, Schreiner=Tischler, Zimmermann, Dachdecker, Maurer
+Maler, Lackierer, Fliesenleger, Glaser, Gerüstbauer, Straßenbauer, Baggerfahrer, Kranführer, Bauarbeiter, Architekt, Statiker
+Bauleiter, Vermesser, Schornsteinfeger, Gärtner, Landwirt, Bauer=Bäuerin, Winzer, Förster, Jäger, Fischer, Imker, Schäfer, Hirte
+Pferdewirt, Reitlehrer, Tierpfleger, Züchter, Fahrer, Busfahrer, Taxifahrer, Lokführer, Zugbegleiter, Schaffner, Pilot
+Flugbegleiter, Steward, Fluglotse, Kapitän, Matrose, Steuermann, Lotse, Seemann, Hafenarbeiter, Lagerist, Logistiker
+Spediteur, Postbote, Briefträger, Paketzusteller, Kurier, Programmierer, Entwickler, Informatiker, Administrator, Webdesigner
+Grafiker, Designer, Illustrator, Fotograf, Kameramann, Regisseur, Schauspieler, Sänger, Musiker, Dirigent, Komponist, Tänzer
+Choreograf, Bildhauer, Künstler, Schriftsteller, Autor, Dichter, Journalist, Redakteur, Reporter, Lektor, Übersetzer
+Dolmetscher, Bibliothekar, Archivar, Buchhändler, Verleger, Drucker, Setzer, Buchbinder, Moderator, Sprecher, Clown, Zauberer
+Artist, Akrobat, Jongleur, Zirkusdirektor, Dompteur, Friseur, Barbier, Kosmetiker, Maskenbildner, Schneider, Näher
+Modedesigner, Schuhmacher=Schuster, Sattler, Gerber, Weber, Färber, Hutmacher, Uhrmacher, Goldschmied, Juwelier
+Edelsteinschleifer, Töpfer, Glasbläser, Korbflechter, Böttcher=Küfer, Wagner, Stellmacher, Drechsler, Geigenbauer, Orgelbauer
+Müller, Brauer, Destillateur, Konditor, Chocolatier, Sommelier, Barkeeper, Barista, Physiker, Chemiker, Biologe, Geologe
+Mathematiker, Astronom, Meteorologe, Historiker, Archäologe, Philosoph, Soziologe, Politologe, Ökonom, Volkswirt, Forscher
+Laborant, Botaniker, Zoologe, Paläontologe, Ethnologe, Linguist, Germanist, Theologe, Pfarrer, Pastor, Priester, Rabbiner
+Imam, Mönch, Nonne, Küster, Politiker, Bürgermeister, Minister, Kanzler, Botschafter, Diplomat, Abgeordneter, Beamter
+Sachbearbeiter, Sekretär, Assistent, Manager, Unternehmer, Berater, Makler, Versicherungsvertreter, Banker, Händler
+Vertreter, Einkäufer, Controller, Trainer, Sportler, Schiedsrichter, Fußballer, Fitnesstrainer, Bademeister, Rettungsschwimmer
+Skilehrer, Bergführer, Reiseleiter, Fremdenführer, Hotelier, Rezeptionist, Portier, Concierge, Kammerjäger, Totengräber
+Bestatter, Henker, Scharfrichter, Gerichtsvollzieher, Gutachter, Sachverständiger, Hausmeister, Gebäudereiniger, Straßenkehrer
+Müllmann, Pförtner, Wachmann, Türsteher, Leibwächter, Spion, Agent, Pirat, Astronaut, Kosmonaut, Taucher, Bergmann, Steiger
+Köhler, Salzsieder, Flößer, Fuhrmann, Kutscher, Wirt, Gastwirt, Bauer, Knecht, Magd, Fischhändler, Gemüsehändler, Antiquar
+Restaurator, Konservator, Kurator, Museumsführer, Tätowierer, Piercer, Fußpfleger, Podologe, Orthopäde, Radiologe, Anästhesist
+Kardiologe, Neurologe, Dermatologe, Urologe, Gynäkologe, Pädiater, Kinderarzt, Hausarzt, Internist, Pathologe, Rechtsmediziner
+
+@pflanzen | Pflanzen | eine Pflanze
+> baeume | Bäume & Sträucher | einen Baum oder Strauch
+Eiche, Buche, Birke, Ahorn, Esche, Linde, Ulme, Erle, Weide, Pappel, Kastanie, Rosskastanie, Platane, Hainbuche, Eberesche
+Kiefer, Fichte, Tanne, Lärche, Zeder, Eibe, Wacholder, Thuja, Zypresse, Douglasie, Ginkgo, Mammutbaum, Palme, Kokospalme
+Dattelpalme, Olivenbaum, Zitronenbaum, Feigenbaum, Mandelbaum, Walnussbaum, Kirschbaum, Apfelbaum, Birnbaum, Pflaumenbaum
+Robinie, Akazie, Mimose, Eukalyptus, Teakbaum, Mahagoni, Ebenholz, Balsabaum, Bambus, Baobab, Drachenbaum, Mangrove, Banyan
+Korkeiche, Trauerweide, Kopfweide, Silberweide, Haselnussstrauch, Hasel, Holunder, Weißdorn, Schlehdorn, Hartriegel, Liguster
+Flieder, Forsythie, Rhododendron, Azalee, Buchsbaum, Stechpalme, Efeu, Mistel, Hortensie, Jasmin, Magnolie, Oleander
+Hibiskus, Bougainvillea, Goldregen, Kirschlorbeer, Lorbeer, Berberitze, Spiere, Zierquitte, Felsenbirne, Sommerflieder
+> blumen | Blumen | eine Blume
+Rose, Tulpe, Narzisse, Osterglocke, Hyazinthe, Krokus, Schneeglöckchen, Märzenbecher, Maiglöckchen, Veilchen, Stiefmütterchen
+Primel, Schlüsselblume, Gänseblümchen, Löwenzahn, Butterblume, Hahnenfuß, Sonnenblume, Margerite, Kamille, Kornblume
+Klatschmohn, Mohn, Lupine, Rittersporn, Eisenhut, Fingerhut, Glockenblume, Vergissmeinnicht, Nelke, Levkoje, Lilie
+Iris, Schwertlilie, Orchidee, Gladiole, Dahlie, Aster, Chrysantheme, Studentenblume, Ringelblume, Tagetes, Petunie, Geranie
+Pelargonie, Fuchsie, Begonie, Alpenveilchen, Anemone, Buschwindröschen, Leberblümchen, Edelweiß, Enzian, Arnika
+Pfingstrose, Lavendel, Lotos, Seerose, Teichrose, Strohblume, Skabiose, Phlox, Cosmea, Zinnie, Malve, Stockrose, Akelei
+Königskerze, Nachtkerze, Mädesüß, Wiesenschaumkraut, Kuckuckslichtnelke, Tränendes Herz, Narzisse, Amaryllis, Freesie
+> kraeuter | Kräuter & Wildpflanzen | ein Kraut oder eine Wildpflanze
+Salbei, Thymian, Rosmarin, Minze, Pfefferminze, Melisse, Basilikum, Oregano, Majoran, Petersilie, Dill, Estragon, Koriander
+Kerbel, Liebstöckel, Bohnenkraut, Borretsch, Bärlauch, Brennnessel, Giersch, Sauerampfer, Spitzwegerich, Breitwegerich
+Schafgarbe, Johanniskraut, Baldrian, Beifuß, Wermut, Rainfarn, Klee, Rotklee, Weißklee, Luzerne, Wicke, Ginster, Heidekraut
+Erika, Moos, Gras, Farn, Adlerfarn, Schachtelhalm, Bärlapp, Schilf, Rohrkolben, Binse, Wasserlinse, Alge, Seetang, Tang
+Wegerich, Distel, Klette, Disteln, Ackerschachtelhalm, Taubnessel, Gundermann, Knoblauchsrauke, Bingelkraut, Wiesenknopf
+> zimmer | Sukkulenten & Zimmerpflanzen | eine Zimmerpflanze
+Kaktus, Aloe, Agave, Yucca, Dickblatt, Geldbaum, Echeveria, Hauswurz, Fetthenne, Mauerpfeffer, Gummibaum, Monstera
+Philodendron, Ficus, Zimmerlinde, Birkenfeige, Bogenhanf, Grünlilie, Anthurie, Flamingoblume, Calathea, Efeutute, Weihnachtskaktus
+> nutz | Getreide & Nutzpflanzen | eine Nutzpflanze
+Weizen, Roggen, Gerste, Hafer, Dinkel, Mais, Reis, Hirse, Buchweizen, Quinoa, Amarant, Triticale, Raps, Flachs, Hanf
+Baumwolle, Jute, Sisal, Tabak, Tee, Kaffee, Kakao, Zuckerrübe, Zuckerrohr, Hopfen, Soja, Lein, Senf
+>
+# Fleischfressende und Giftpflanzen
+Venusfliegenfalle, Sonnentau, Kannenpflanze, Wasserschlauch, Fettkraut, Tollkirsche, Bilsenkraut, Stechapfel, Herbstzeitlose
+Schierling, Seidelbast, Nachtschatten, Engelstrompete, Rizinus, Wolfsmilch, Christrose, Fliegenpilz, Bärenklau, Riesenbärenklau
+
+@instrumente | Musikinstrumente | ein Musikinstrument
+Klavier, Flügel, Orgel, Cembalo, Akkordeon, Harmonika, Mundharmonika, Bandoneon, Keyboard, Synthesizer, Geige=Violine, Bratsche
+Viola, Cello=Violoncello, Kontrabass, Bass, E-Bass, Gitarre, E-Gitarre, Konzertgitarre, Laute, Mandoline, Banjo, Ukulele
+Balalaika, Sitar, Zither, Harfe, Hackbrett, Lyra, Leier, Flöte, Querflöte, Blockflöte, Piccolo, Panflöte, Pfeife, Okarina
+Klarinette, Bassklarinette, Oboe, Englischhorn, Fagott, Kontrafagott, Saxophon, Dudelsack, Schalmei, Krummhorn, Trompete
+Posaune, Horn, Waldhorn, Tuba, Kornett, Flügelhorn, Euphonium, Alphorn, Posthorn, Jagdhorn, Didgeridoo, Schlagzeug, Trommel
+Pauke, Becken, Triangel, Xylophon, Marimba, Vibraphon, Glockenspiel, Röhrenglocken, Gong, Tamburin, Kastagnetten, Rassel
+Maracas, Cajón, Bongo, Conga, Djembe, Tabla, Steeldrum, Kalimba, Handpan, Glasharmonika, Theremin, Melodica, Harmonium
+Celesta, Spinett, Clavichord, Hammerklavier, Leierkasten, Drehorgel, Spieluhr, Schellenbaum, Kuhglocke, Guiro, Cabasa
+Claves, Waschbrett, Maultrommel, Shakuhachi, Erhu, Pipa, Koto, Shamisen, Oud, Saz, Bouzouki, Dombra, Charango, Berimbau
+Cavaquinho, Gambe, Fiedel, Drehleier, Nyckelharpa, Hardangerfiedel, Psalter, Krummbogen, Posaunenchor, Sackpfeife, Zink
+Serpent, Ophikleide, Sousaphon, Basstuba, Tenorhorn, Bariton, Kleine Trommel, Große Trommel, Standtom, Hi-Hat, Crashbecken
+Holzblock, Schlitztrommel, Bodhrán, Tin Whistle, Dulzian, Rauschpfeife, Traversflöte, Querpfeife, Fanfare, Lure, Schofar
+
+@sport | Sportarten | eine Sportart
+Fußball, Handball, Basketball, Volleyball, Tennis, Tischtennis, Badminton, Squash, Golf, Hockey, Eishockey, Baseball, Softball
+Rugby, Football, Cricket, Polo, Lacrosse, Wasserball, Schwimmen, Turmspringen, Wasserspringen, Synchronschwimmen, Rudern
+Kanu, Kajak, Segeln, Surfen, Windsurfen, Kitesurfen, Wellenreiten, Tauchen, Wasserski, Leichtathletik, Laufen=Joggen=Jogging, Marathon, Sprint
+Hürdenlauf, Weitsprung, Hochsprung, Stabhochsprung, Dreisprung, Kugelstoßen, Diskuswurf, Speerwurf, Hammerwurf, Zehnkampf
+Siebenkampf, Gehen, Turnen, Gerätturnen, Trampolin, Boxen, Ringen, Judo, Karate, Taekwondo, Jiu-Jitsu, Aikido, Kendo, Sumo
+Fechten, Bogenschießen, Schießen, Biathlon, Skilanglauf, Skispringen, Abfahrtslauf, Slalom, Snowboard, Eiskunstlauf
+Eisschnelllauf, Shorttrack, Curling, Rodeln, Bobfahren, Skeleton, Radsport=Radfahren, Mountainbike, BMX, Reiten, Dressurreiten
+Springreiten, Voltigieren, Triathlon, Gewichtheben, Bodybuilding, Klettern, Bouldern, Bergsteigen, Wandern, Orientierungslauf
+Skateboard, Inlineskaten, Rollhockey, Snooker, Billard, Darts, Schach, Bowling, Kegeln, Boule, Boccia, Minigolf, Frisbee, Faustball
+Korbball, Netball, Kabaddi, Pétanque, Parkour, Crossfit, Aerobic, Yoga, Pilates, Zumba, Tanzen, Drachenfliegen, Gleitschirmfliegen
+Fallschirmspringen, Segelfliegen, Motorsport, Rallye, Speedway, Motocross, Kartfahren, Tauziehen, Bullenreiten, Hurling
+Ringtennis, Rhönradturnen, Rollstuhlbasketball, Sepak Takraw, Floorball, Unihockey, Bandy, Ringen, Capoeira, Kickboxen
+Muay Thai, Wrestling, Freeclimbing, Slackline, Skifahren, Rennrodeln, Paragliding, Rafting, Canyoning, Kitesport, Stehpaddeln
+
+@koerper | Körper | einen Körperteil oder ein Organ
+Kopf, Haar, Stirn, Schläfe, Auge, Augenbraue, Wimper, Lid, Nase, Nasenflügel, Ohr, Ohrläppchen, Mund, Lippe, Zahn, Zunge
+Gaumen, Kiefer, Kinn, Wange=Backe, Hals, Nacken, Kehle, Schulter, Arm, Bein, Oberarm, Ellbogen=Ellenbogen, Unterarm, Handgelenk, Hand
+Handfläche, Finger, Daumen, Zeigefinger, Mittelfinger, Ringfinger, Nagel, Fingernagel, Brust, Busen, Rippe, Bauch, Nabel
+Rücken, Wirbelsäule, Hüfte, Gesäß=Po, Hintern, Oberschenkel, Knie, Kniescheibe, Unterschenkel, Wade, Schienbein, Knöchel
+Fuß, Ferse, Sohle, Zeh=Zehe, Herz, Lunge, Leber, Niere, Milz, Magen, Darm, Dünndarm, Dickdarm, Blinddarm, Zwölffingerdarm
+Enddarm, Speiseröhre, Luftröhre, Kehlkopf, Gallenblase, Bauchspeicheldrüse, Schilddrüse, Nebenniere, Gehirn=Hirn, Kleinhirn
+Rückenmark, Harnblase=Blase, Gebärmutter, Eierstock, Hoden, Prostata, Haut, Schädel, Knochen, Schlüsselbein, Schulterblatt
+Oberarmknochen, Elle, Speiche, Handwurzel, Mittelhand, Brustbein, Becken, Kreuzbein, Steißbein, Oberschenkelknochen
+Wadenbein, Fußwurzel, Mittelfuß, Wirbel, Halswirbel, Gelenk, Sehne, Muskel, Bizeps, Trizeps, Deltamuskel, Zwerchfell
+Achillessehne, Meniskus, Bandscheibe, Mandel, Rachen, Zäpfchen, Netzhaut, Hornhaut, Pupille, Iris, Linse, Trommelfell, Hammer
+Amboss, Steigbügel, Ohrmuschel, Gehörgang, Schnecke, Stirnhöhle, Kieferhöhle, Speicheldrüse, Tränendrüse, Lymphknoten
+Vene, Arterie, Aorta, Kapillare, Herzkammer, Vorhof, Herzklappe, Bindehaut, Augapfel, Lederhaut, Aderhaut, Glaskörper
+Schläfenbein, Stirnbein, Scheitelbein, Hinterhauptbein, Keilbein, Jochbein, Nasenbein, Unterkiefer, Oberkiefer, Zungenbein
+Rippenfell, Brustfell, Bauchfell, Herzbeutel, Hirnhaut, Epiphyse, Hypophyse, Thymus, Eileiter, Samenleiter, Nebenhoden
+Harnleiter, Harnröhre, Dammbereich, Leiste, Achsel, Ellenbeuge, Kniekehle, Fußrücken, Fußgewölbe, Zehennagel, Daumenballen
+Handballen, Fingerkuppe, Augenlid, Nasenspitze, Nasenbein, Nasenscheidewand, Kehldeckel, Stimmband, Mundhöhle, Zahnfleisch
+Weisheitszahn, Backenzahn, Schneidezahn, Eckzahn, Milchzahn, Zahnschmelz, Zahnbein, Speichel, Waden, Sprunggelenk
+
+@steine | Steine | einen Edelstein, ein Mineral oder Gestein
+# Edelsteine und Schmucksteine
+Diamant, Rubin, Saphir, Smaragd, Amethyst, Topas, Opal, Perle, Bernstein, Jade, Granat, Turmalin, Aquamarin, Citrin=Zitrin
+Bergkristall, Rosenquarz, Rauchquarz, Achat, Onyx, Jaspis, Karneol, Chalcedon, Lapislazuli, Malachit, Azurit, Türkis
+Mondstein, Sonnenstein, Labradorit, Peridot, Olivin, Zirkon, Spinell, Tansanit, Alexandrit, Beryll, Morganit, Heliodor
+Katzenauge, Tigerauge, Falkenauge, Obsidian, Hämatit, Rhodochrosit, Sodalith, Amazonit, Larimar, Chrysopras, Chrysokoll
+Moldavit, Jet, Gagat, Koralle, Zirkonia, Aventurin, Pyrop, Almandin, Spessartin, Andradit, Grossular, Tsavorit, Demantoid
+Rhodolith, Iolith, Kunzit, Hiddenit, Rubellit, Indigolith, Verdelith, Paraiba, Charoit, Sugilith, Variszit, Prehnit, Thulit
+# Mineralien
+Pyrit, Markasit, Magnetit, Limonit, Siderit, Bauxit, Bleiglanz=Galenit, Zinkblende=Sphalerit, Zinnober, Kupferkies
+Chalkopyrit, Kuprit, Fluorit=Flussspat, Calcit=Kalkspat, Aragonit, Dolomit, Magnesit, Gips, Alabaster, Anhydrit, Baryt=Schwerspat
+Coelestin, Halit=Steinsalz, Sylvin, Quarz, Feldspat, Orthoklas, Plagioklas, Glimmer, Muskovit, Biotit, Chlorit, Talk
+Serpentin, Asbest, Hornblende, Augit, Epidot, Kyanit=Disthen, Andalusit, Sillimanit, Staurolith, Cordierit, Apatit, Monazit
+Wolframit, Scheelit, Kassiterit=Zinnstein, Uraninit=Pechblende, Graphit, Schwefel, Korund, Rutil, Ilmenit, Chromit, Cassiterit
+Realgar, Auripigment, Antimonit, Stibnit, Azurit, Smithsonit, Hemimorphit, Wulfenit, Vanadinit, Pyromorphit, Mimetesit
+Rhodonit, Cerussit, Anglesit, Brucit, Zeolith, Natrolith, Stilbit, Heulandit, Analcim, Datolith, Axinit, Epidot, Vesuvian
+Kaolinit, Montmorillonit, Illit, Pyrophyllit, Wollastonit, Diopsid, Enstatit, Spodumen, Lepidolith, Petalit, Amblygonit
+# Gesteine
+Granit, Basalt, Marmor, Sandstein, Kalkstein, Schiefer, Gneis, Quarzit, Tuff, Bims, Lava, Gabbro, Diorit, Porphyr, Konglomerat
+Brekzie, Kreide, Kies, Kalk, Salz, Sand, Ton, Lehm, Löss, Travertin, Rhyolith, Andesit, Phonolith, Trachyt, Serpentinit, Amphibolit, Granulit
+Grauwacke, Mergel, Dolomitgestein, Kohle, Steinkohle, Braunkohle, Anthrazit, Torf, Feuerstein, Flint, Hornstein, Kieselschiefer
+Peridotit, Eklogit, Phyllit, Glimmerschiefer, Hornfels, Migmatit, Syenit, Tonschiefer, Dachschiefer, Nagelfluh, Molasse
+Rotliegend, Buntsandstein, Muschelkalk, Keuper, Kreidekalk, Pegmatit, Aplit, Dolerit, Diabas, Melaphyr, Kimberlit, Karbonatit
+
+@elemente | Elemente | ein chemisches Element
+Wasserstoff, Helium, Lithium, Beryllium, Bor, Kohlenstoff, Stickstoff, Sauerstoff, Fluor, Neon, Natrium, Magnesium, Aluminium
+Silizium=Silicium, Phosphor, Schwefel, Chlor, Argon, Kalium, Kalzium=Calcium, Scandium, Titan, Vanadium=Vanadin, Chrom
+Mangan, Eisen, Kobalt=Cobalt, Nickel, Kupfer, Zink, Gallium, Germanium, Arsen, Selen, Brom, Krypton, Rubidium, Strontium
+Yttrium, Zirkonium=Zirconium, Niob, Molybdän, Technetium, Ruthenium, Rhodium, Palladium, Silber, Kadmium=Cadmium, Indium
+Zinn, Antimon, Tellur, Jod=Iod, Xenon, Cäsium=Caesium, Barium, Lanthan, Cer, Praseodym, Neodym, Promethium, Samarium
+Europium, Gadolinium, Terbium, Dysprosium, Holmium, Erbium, Thulium, Ytterbium, Lutetium, Hafnium, Tantal, Wolfram, Rhenium
+Osmium, Iridium, Platin, Gold, Quecksilber, Thallium, Blei, Wismut=Bismut, Polonium, Astat, Radon, Francium, Radium
+Actinium=Aktinium, Thorium, Protactinium, Uran, Neptunium, Plutonium, Americium, Curium, Berkelium, Californium
+Einsteinium, Fermium, Mendelevium, Nobelium, Lawrencium, Rutherfordium, Dubnium, Seaborgium, Bohrium, Hassium, Meitnerium
+Darmstadtium, Roentgenium=Röntgenium, Copernicium=Kopernicium, Nihonium, Flerovium, Moscovium, Livermorium, Tenness, Oganesson
+
+@gerichte | Gerichte | ein Gericht
+Schnitzel, Wiener Schnitzel, Rouladen, Sauerbraten, Schweinebraten, Braten, Eisbein, Schweinshaxe=Haxe, Currywurst, Bratwurst
+Weißwurst, Leberkäse, Königsberger Klopse, Frikadelle=Bulette, Hackbraten, Gulasch, Eintopf, Erbsensuppe, Linseneintopf
+Kartoffelsuppe, Kartoffelsalat, Bratkartoffeln, Kartoffelpuffer=Reibekuchen, Kartoffelknödel, Semmelknödel, Spätzle
+Käsespätzle, Maultaschen, Schupfnudeln, Sauerkraut, Labskaus, Matjes, Fischbrötchen, Rührei, Spiegelei, Omelett, Pfannkuchen
+Eierkuchen, Palatschinken, Kaiserschmarrn, Germknödel, Apfelstrudel, Strudel, Nudeln, Spaghetti, Lasagne, Cannelloni, Ravioli
+Tortellini, Gnocchi, Risotto, Pizza, Calzone, Focaccia, Bruschetta, Carpaccio, Tiramisu, Panna Cotta, Minestrone, Ossobuco
+Saltimbocca, Paella, Tortilla, Gazpacho, Tapas, Churros, Moussaka, Gyros, Souvlaki, Tzatziki, Döner, Kebab, Falafel, Hummus
+Couscous, Tajine, Baklava, Börek, Köfte, Lahmacun, Sushi, Maki, Sashimi, Ramen, Tempura, Teriyaki, Pho, Curry, Biryani
+Naan, Samosa, Dal, Chili con Carne, Burrito, Taco, Nachos, Quesadilla, Guacamole, Enchilada, Fajitas, Hamburger=Burger, Cheeseburger
+Hotdog, Pommes, Sandwich, Pancakes, Waffeln, Ratatouille, Quiche, Crêpe, Croissant, Baguette, Bouillabaisse, Fondue, Raclette
+Rösti, Borschtsch, Soljanka, Pelmeni, Blini, Piroggen, Bigos, Langos, Cevapcici, Stifado, Haggis, Pudding, Auflauf, Gratin
+Suppe, Salat, Brei, Porridge, Müsli, Pasta, Reis, Gemüsepfanne, Wok, Grillgut, Steak, Gulaschsuppe, Zwiebelsuppe, Tomatensuppe
+Hühnersuppe, Brühe, Bouillon, Kasseler, Rippchen, Schäufele, Ente, Gänsebraten, Martinsgans, Karpfen blau, Rollmops, Bismarckhering
+Klöße, Knödel, Dampfnudeln, Hefeklöße, Milchreis, Grießbrei, Rote Grütze, Eierlikör, Pfannkuchensuppe, Flädlesuppe, Dönerteller
+Kürbissuppe, Spargelsuppe, Gazpacho, Tarte, Soufflé, Frittata, Arancini, Parmigiana, Vitello Tonnato, Osso Buco, Polenta, Pesto
+Tapenade, Aioli, Kroketten, Frühlingsrolle, Wan Tan, Dim Sum, Peking-Ente, Chop Suey, Nasi Goreng, Satay, Rendang, Kimchi, Bibimbap
+
+@kleidung | Kleidung | ein Kleidungsstück
+T-Shirt, Hemd, Bluse, Pullover, Pulli, Sweatshirt, Hoodie, Strickjacke, Weste, Jacke, Mantel, Anorak, Parka, Trenchcoat
+Regenmantel, Cape, Poncho, Umhang, Blazer, Sakko, Anzug, Smoking, Frack, Jackett, Kostüm, Hose, Jeans, Chino, Bermudas, Shorts
+Leggings, Jogginghose, Cargohose, Latzhose, Lederhose, Rock, Minirock, Kleid, Abendkleid, Cocktailkleid, Sommerkleid, Dirndl
+Overall, Jumpsuit, Schlafanzug=Pyjama, Nachthemd, Morgenmantel, Bademantel, Unterhose, Slip, Boxershorts, Unterhemd, Socke
+Strumpf, Strumpfhose, Kniestrumpf, Schal, Halstuch, Krawatte, Fliege, Handschuh, Fäustling, Mütze, Hut, Kappe, Basecap
+Baskenmütze, Barett, Stirnband, Kopftuch, Schleier, Zylinder, Melone, Fedora, Strohhut, Gürtel, Hosenträger, Schuh, Stiefel
+Sandale, Sneaker, Turnschuh, Halbschuh, Pumps, Ballerina, Mokassin, Pantoffel, Hausschuh, Clogs, Flip-Flops, Gummistiefel
+Wanderschuh, Skischuh, Bikini, Badehose, Badeanzug, Trikot, Kittel, Schürze, Uniform, Robe, Talar, Kutte, Toga, Kimono, Sari
+Kaftan, Burka, Hijab, Turban, Sarong, Lendenschurz, Kilt, Janker, Trachtenjacke, Gehrock, Mieder, Korsett, Petticoat, Reifrock
+Stola, Bomberjacke, Lederjacke, Daunenjacke, Fleecejacke, Windjacke, Regenjacke, Cardigan, Tunika, Tanktop, Poloshirt
+Rollkragenpullover=Rolli, BH, Büstenhalter, Gamasche, Stulpen, Legwarmer, Overknees, Latzrock, Bolero, Ulster, Lodenmantel
+Pelerine, Havelock, Dufflecoat, Cutaway, Gilet, Pelz, Fell, Kapuze, Mundschutz, Lätzchen, Windel, Body, Strampler, Wams, Kniebundhose
+
+@sprachen | Sprachen | eine Sprache
+Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Schwedisch, Norwegisch, Dänisch
+Isländisch, Finnisch, Estnisch, Lettisch, Litauisch, Polnisch, Tschechisch, Slowakisch, Ungarisch, Rumänisch, Bulgarisch
+Serbisch, Kroatisch, Bosnisch, Slowenisch, Mazedonisch, Albanisch, Griechisch, Türkisch, Russisch, Ukrainisch
+Weißrussisch, Georgisch, Armenisch, Aserbaidschanisch, Kasachisch, Usbekisch, Turkmenisch, Kirgisisch, Tadschikisch
+Persisch=Farsi, Kurdisch, Paschtu, Urdu, Hindi, Bengalisch, Punjabi, Gujarati, Marathi, Tamil, Telugu, Kannada, Malayalam
+Singhalesisch, Nepalesisch, Tibetisch, Chinesisch, Mandarin, Kantonesisch, Japanisch, Koreanisch, Mongolisch, Vietnamesisch
+Thai, Laotisch, Khmer, Birmanisch, Malaiisch, Indonesisch, Tagalog, Hebräisch, Arabisch, Aramäisch, Amharisch, Tigrinya
+Somali, Swahili, Haussa, Yoruba, Igbo, Zulu, Xhosa, Afrikaans, Sesotho, Shona, Wolof, Lingala, Latein, Altgriechisch
+Sanskrit, Esperanto, Gälisch, Irisch, Walisisch, Bretonisch, Baskisch, Katalanisch, Galicisch, Okzitanisch, Korsisch
+Sardisch, Friesisch, Plattdeutsch, Jiddisch, Luxemburgisch, Rätoromanisch, Sorbisch, Romani, Maltesisch, Hawaiianisch
+Maori, Samoanisch, Tahitianisch, Quechua, Aymara, Guarani, Nahuatl, Navajo, Cherokee, Inuktitut, Grönländisch, Samisch
+Färöisch, Bairisch, Schwäbisch, Sächsisch, Kölsch, Berlinerisch, Hessisch, Fränkisch, Alemannisch, Kymrisch, Manx, Kornisch
+
+@farben | Farben | eine Farbe
+Rot, Blau, Gelb, Grün, Orange, Violett, Lila, Rosa, Pink, Braun, Schwarz, Weiß, Grau, Beige, Türkis, Cyan, Magenta, Purpur
+Karmin=Karminrot, Scharlach, Zinnober, Bordeaux, Weinrot, Burgunder, Kirschrot, Rubinrot, Ziegelrot, Rostrot, Feuerrot
+Signalrot, Himbeerrot, Koralle, Lachs, Apricot, Ocker, Sienna, Umbra, Terrakotta, Kupfer, Bronze, Gold, Silber, Messing
+Senf, Zitronengelb, Kanariengelb, Sonnengelb, Safran, Honig, Bernstein, Khaki, Oliv=Olivgrün, Moosgrün, Tannengrün
+Smaragdgrün, Jadegrün, Mintgrün, Lindgrün, Apfelgrün, Neongrün, Petrol, Aquamarin, Azur, Himmelblau, Hellblau, Dunkelblau
+Marineblau, Königsblau, Kobaltblau, Ultramarin, Preußischblau, Indigo, Saphirblau, Taubenblau, Eisblau, Lavendel, Flieder
+Mauve, Fuchsia, Amethyst, Aubergine, Pflaume, Rosé, Altrosa, Taupe, Anthrazit, Schiefergrau, Silbergrau, Elfenbein, Creme
+Champagner, Perlweiß, Schneeweiß, Mokka, Schokolade, Kastanie, Haselnuss, Zimt, Karamell, Sand, Ecru, Cognac, Tabak
+Mahagoni, Rostbraun, Sepia, Blutrot, Rosenrot, Pfirsich, Mandarine, Mais, Gelbgrün, Blaugrün, Graublau, Grünblau, Violettblau
+Zyklam, Orchidee, Heliotrop, Veilchenblau, Kornblumenblau, Lapislazuli, Smalte, Berliner Blau, Kremser Weiß, Zinkweiß
+
+@fluesse | Flüsse | einen Fluss
+Rhein, Donau, Elbe, Weser, Ems, Oder, Main, Neckar, Mosel, Saar, Lahn, Ruhr, Lippe, Isar, Inn, Lech, Iller, Salzach, Spree
+Havel, Saale, Mulde, Fulda, Werra, Aller, Leine, Eder, Nahe, Sieg, Rur, Erft, Wupper, Regnitz, Naab, Altmühl, Tauber, Jagst
+Kocher, Enz, Murg, Kinzig, Dreisam, Aare, Reuss, Limmat, Rhône, Ticino=Tessin, Saône, Seine, Loire, Garonne, Dordogne, Marne
+Oise, Somme, Maas, Schelde, Themse, Severn, Mersey, Shannon, Po, Tiber, Arno, Etsch, Piave, Ebro, Tajo, Duero, Guadalquivir
+Weichsel, Warthe, Memel, Düna, Newa, Wolga, Don, Dnepr, Dnister, Ural, Ob, Jenissei, Lena, Amur, Irtysch, Moskwa, Kama, Oka
+Theiß, Save, Drau, Mur, Enns, Traun, March, Moldau, Drina, Morava, Vardar, Maritza, Nil, Kongo, Niger, Sambesi, Limpopo
+Oranje, Senegal, Gambia, Okavango, Tigris, Euphrat, Jordan, Indus, Ganges, Brahmaputra, Jangtse, Mekong, Irrawaddy
+Salween, Amazonas, Orinoko, Paraná, Paraguay, Mississippi, Missouri, Ohio, Colorado, Columbia, Hudson, Yukon, Rio Grande
+Murray, Darling, Waikato, Sankt-Lorenz-Strom, Gelber Fluss, Rio de la Plata, Tocantins, Madeira, Negro, Xingu, Magdalena
+
+@fahrzeuge | Fahrzeuge | ein Fahrzeug
+Auto=PKW=Pkw, Limousine, Kombi, Cabrio, Coupé, Geländewagen, Van, Kleinbus, Bus, Reisebus, Lkw=Laster, Sattelzug, Transporter, Pickup
+Traktor=Trecker, Bagger, Planierraupe, Radlader, Kran, Walze, Mähdrescher, Gabelstapler, Müllwagen, Kehrmaschine, Krankenwagen
+Feuerwehrauto, Streifenwagen, Taxi, Motorrad, Roller, Moped, Mofa, Quad, Fahrrad, Rennrad, Tretroller, Dreirad, Einrad
+Tandem, Lastenrad, Rikscha, Tuk-Tuk, Kutsche, Karren, Wagen, Schlitten, Straßenbahn=Tram, U-Bahn, S-Bahn, Zug, Dampflok
+Lokomotive, Güterzug, Seilbahn, Gondel, Sessellift, Standseilbahn, Zahnradbahn, Schiff, Boot, Ruderboot, Segelboot
+Segelschiff, Jacht=Yacht, Katamaran, Fähre, Frachter, Tanker, Containerschiff, Kreuzfahrtschiff, Dampfer, Schlepper, U-Boot
+Kanu, Kajak, Floß, Schlauchboot, Tretboot, Jetski, Luftkissenboot, Flugzeug, Düsenjet, Segelflugzeug, Hubschrauber
+Helikopter, Zeppelin, Heißluftballon, Drohne, Rakete, Raumschiff, Raumfähre, Panzer, Jeep, Schneemobil, Pistenraupe
+Rollstuhl, Skateboard, Segway, Hoverboard, E-Scooter, Wohnmobil, Wohnwagen, Anhänger, Leiterwagen, Bollerwagen, Kinderwagen
+Fiaker, Droschke, Pferdekutsche, Planwagen, Postkutsche, Sänfte, Handkarren, Dampfwalze, Lastwagen, Muldenkipper, Hubwagen
+
+@werkzeuge | Werkzeuge | ein Werkzeug
+Hammer, Zange, Beißzange, Kombizange, Rohrzange, Schraubenzieher=Schraubendreher, Schraubenschlüssel, Maulschlüssel
+Ringschlüssel, Steckschlüssel, Inbusschlüssel, Drehmomentschlüssel, Säge, Handsäge, Bügelsäge, Stichsäge, Kreissäge
+Kettensäge, Feinsäge, Fuchsschwanz, Axt, Beil, Hacke, Spaten, Schaufel, Harke=Rechen, Gabel, Forke, Sense, Sichel, Hippe
+Schere, Gartenschere, Heckenschere, Astschere, Messer, Skalpell, Feile, Raspel, Hobel, Stemmeisen, Meißel, Bohrer
+Bohrmaschine, Akkuschrauber, Schlagbohrer, Bohrhammer, Fräse, Oberfräse, Schleifer, Winkelschleifer, Flex, Schleifpapier
+Schmirgelpapier, Zollstock, Maßband, Wasserwaage, Winkel, Zirkel, Lineal, Schieblehre=Messschieber, Mikrometer, Lot
+Schlagschnur, Schraubstock, Schraubzwinge=Zwinge, Klemme, Leiter, Pinsel, Spachtel, Kelle, Maurerkelle, Glättkelle
+Schubkarre, Brecheisen=Brechstange, Kuhfuß, Nageleisen, Pickel, Spitzhacke, Vorschlaghammer, Fäustel, Gummihammer, Amboss
+Lötkolben, Heißklebepistole, Tacker, Taschenlampe, Multimeter, Seitenschneider, Abisolierzange, Crimpzange, Rohrschneider
+Gewindeschneider, Reibahle, Körner, Reißnadel, Handbohrer, Schneidbrenner, Schweißgerät, Heißluftgebläse, Pfannenwender
+Kartoffelstampfer, Dosenöffner, Korkenzieher, Nussknacker, Schöpflöffel, Reibe, Nudelholz, Schneebesen, Sieb, Trichter
+
+@suesses | Backwaren & Süßes | eine Backware oder Süßigkeit
+Gummibärchen, Schokolade, Praline, Lakritz, Bonbon, Marzipan, Nougat, Karamell, Kaugummi, Lutscher, Waffel, Keks, Plätzchen
+Lebkuchen, Stollen, Baumkuchen, Windbeutel, Eclair, Berliner=Krapfen, Donut, Muffin, Brownie, Cupcake, Torte, Sahnetorte
+Käsekuchen, Apfelkuchen, Streuselkuchen, Bienenstich, Sachertorte, Mohnkuchen, Rührkuchen, Marmorkuchen, Gugelhupf, Brezel
+Croissant, Hörnchen, Brötchen=Semmel=Schrippe, Brot, Baguette, Zopf=Hefezopf, Butterkuchen, Zimtschnecke, Franzbrötchen
+Amerikaner, Trüffel, Schokoriegel, Eis=Eiscreme, Softeis, Sorbet, Pudding, Wackelpudding=Götterspeise, Mousse, Tiramisu
+Panna Cotta, Crème brûlée, Macaron, Baklava, Spekulatius, Dominostein, Schokokuss=Schaumkuss, Zuckerwatte, Popcorn
+Fruchtgummi=Weingummi, Salmiak, Mozartkugel, Eistüte=Waffeleis, Eisbecher, Pfeffernuss, Printe, Bethmännchen, Florentiner
+Kokosmakrone=Makrone, Vanillekipferl, Zimtstern, Butterkeks, Löffelbiskuit, Biskuit, Strudel, Nussecke, Pflaumenkuchen=Zwetschgenkuchen
+Rhabarberkuchen, Schwarzwälder Kirschtorte, Frankfurter Kranz, Prinzregententorte, Dobostorte, Linzer Torte, Donauwelle
+Eierlikörkuchen, Tarte, Törtchen, Zwieback, Knäckebrot, Laugenbrezel, Laugenstange, Kaiserbrötchen, Roggenbrot, Vollkornbrot
+Pumpernickel, Sauerteigbrot, Fladenbrot, Ciabatta, Focaccia, Naan, Pita, Toast, Toastbrot, Mischbrot, Weißbrot, Dinkelbrot, Mehrkornbrötchen
+
+@getraenke | Getränke | ein Getränk
+Wasser, Mineralwasser, Leitungswasser, Sprudel, Tee, Schwarztee, Grüntee, Kräutertee, Kaffee, Espresso, Cappuccino
+Latte macchiato, Milchkaffee, Kakao, Milch, Saft, Apfelsaft, Orangensaft, Traubensaft, Schorle, Apfelschorle, Limonade, Cola
+Fanta, Brause, Eistee, Energydrink, Smoothie, Bier, Pils, Weizenbier=Weißbier, Kölsch, Altbier, Helles, Radler, Bockbier
+Porter, Stout, Ale, Lager, Schwarzbier, Wein, Rotwein, Weißwein, Rosé, Sekt, Champagner, Prosecco, Glühwein, Punsch, Eierlikör
+Likör, Schnaps, Korn, Obstler, Kirschwasser, Wodka, Whisky, Gin, Rum, Tequila, Cognac, Weinbrand, Brandy, Absinth, Grappa
+Ouzo, Raki, Sake, Met, Most, Apfelwein, Cidre=Cider, Sangria, Cocktail, Mojito, Caipirinha, Bowle, Aperol Spritz, Campari
+Wermut, Ginger Ale, Tonic, Kefir, Buttermilch, Molke, Kwas, Mate, Bubble Tea, Kombucha, Ayran, Lassi, Almdudler, Spezi
+Malzbier, Jägermeister, Underberg, Mezcal, Pisco, Amaretto, Baileys, Eiskaffee, Hugo, Weinschorle, Gespritzter, Federweißer
+
+@kaese | Käse | eine Käsesorte
+Gouda, Edamer, Emmentaler, Camembert, Brie, Parmesan, Mozzarella, Feta, Cheddar, Roquefort, Gorgonzola, Tilsiter, Harzer
+Limburger, Quark, Frischkäse, Mascarpone, Ricotta, Halloumi, Manchego, Pecorino, Appenzeller, Gruyère, Raclette, Bergkäse
+Butterkäse, Schnittkäse, Weichkäse, Hartkäse, Schmelzkäse, Sauermilchkäse, Handkäse, Romadur, Münsterkäse, Allgäuer
+Leerdammer, Maasdam, Havarti, Provolone, Grana Padano, Asiago, Taleggio, Burrata, Stilton, Wensleydale, Comté, Cantal
+Reblochon, Munster, Époisses, Chaource, Morbier, Mimolette, Boursin, Vacherin, Tête de Moine, Sbrinz, Hüttenkäse
+Ziegenkäse, Schafskäse, Rahmkäse, Tomme, Jarlsberg, Gjetost, Cheshire, Gloucester, Edelpilzkäse, Cambozola, Mondseer
+Quargel, Korbkäse, Emmentaler, Tilsit, Steppenkäse, Gorgonzola dolce, Camembert de Normandie, Blauschimmelkäse, Bleu d'Auvergne
+
+@autos | Automarken | eine Automarke
+Volkswagen=VW, BMW, Audi, Mercedes=Mercedes-Benz, Opel, Porsche, Ford, Toyota, Honda, Mazda, Nissan, Renault, Peugeot
+Citroën, Fiat, Skoda=Škoda, Seat, Volvo, Saab, Tesla, Ferrari, Lamborghini, Maserati, Alfa Romeo, Jaguar, Bentley, Rolls-Royce
+Mini, Smart, Trabant, Wartburg, Dacia, Kia, Hyundai, Suzuki, Subaru, Mitsubishi, Lexus, Chevrolet, Cadillac, Jeep, Dodge
+Bugatti, Lotus, Aston Martin, McLaren, Lancia, Daihatsu, Isuzu, Lada, Land Rover, Range Rover, Chrysler, Buick, Pontiac
+Lincoln, Hummer, Infiniti, Acura, Genesis, Polestar, BYD, MG, Borgward, Maybach, Horch, DKW, NSU, Wanderer, Goggomobil
+Simca, Talbot, Rover, Austin, Morris, Triumph, Vauxhall, Holden, Tatra, Zastava, Yugo, Moskwitsch, Tata, Mahindra, Proton
+
+@staedte | Städte in Deutschland | eine deutsche Stadt
+Berlin, Hamburg, München, Köln, Frankfurt, Stuttgart, Düsseldorf, Dortmund, Essen, Leipzig, Bremen, Dresden, Hannover
+Nürnberg, Duisburg, Bochum, Wuppertal, Bielefeld, Bonn, Münster, Karlsruhe, Mannheim, Augsburg, Wiesbaden, Gelsenkirchen
+Mönchengladbach, Braunschweig, Chemnitz, Kiel, Aachen, Halle, Magdeburg, Freiburg, Krefeld, Lübeck, Mainz, Erfurt
+Oberhausen, Rostock, Kassel, Hagen, Hamm, Saarbrücken, Mülheim, Potsdam, Ludwigshafen, Oldenburg, Leverkusen, Osnabrück
+Solingen, Heidelberg, Herne, Neuss, Darmstadt, Paderborn, Regensburg, Ingolstadt, Würzburg, Fürth, Wolfsburg, Offenbach
+Ulm, Heilbronn, Pforzheim, Göttingen, Bottrop, Trier, Recklinghausen, Reutlingen, Bremerhaven, Koblenz, Bergisch Gladbach
+Jena, Remscheid, Erlangen, Moers, Siegen, Hildesheim, Salzgitter, Cottbus, Gütersloh, Kaiserslautern, Witten, Gera
+Iserlohn, Zwickau, Schwerin, Esslingen, Düren, Tübingen, Flensburg, Ratingen, Konstanz, Marburg, Gießen=Giessen, Lüneburg
+Dessau, Bamberg, Bayreuth, Plauen, Neumünster, Norderstedt, Delmenhorst, Wilhelmshaven, Worms, Villingen-Schwenningen
+Minden, Rosenheim, Landshut, Passau, Weimar, Görlitz, Stralsund, Greifswald, Wismar, Brandenburg, Eisenach, Fulda, Hanau
+Celle, Goslar, Wernigerode, Quedlinburg, Meißen, Bautzen, Oberammergau, Garmisch-Partenkirchen, Bad Homburg, Baden-Baden
+Husum, Cuxhaven, Emden, Aurich, Lindau, Friedrichshafen, Ravensburg, Offenburg, Lörrach, Singen, Speyer, Landau, Pirmasens
+Zweibrücken, Bingen, Idar-Oberstein, Mayen, Andernach, Neuwied, Lahnstein, Cochem, Bernkastel-Kues, Wittlich, Merzig
+Saarlouis, Neunkirchen, St. Ingbert, Völklingen, Eberswalde, Frankfurt an der Oder=Frankfurt Oder, Schwedt, Neubrandenburg
+Stendal, Halberstadt, Naumburg, Merseburg, Bernburg, Zeitz, Altenburg, Gotha, Arnstadt, Suhl, Nordhausen, Mühlhausen
+
+@berge | Berge & Gebirge | einen Berg oder ein Gebirge
+Zugspitze, Mont Blanc=Montblanc, Matterhorn, Eiger, Mönch, Jungfrau, Großglockner, Watzmann, Brocken, Feldberg, Fichtelberg
+Everest=Mount Everest, K2, Kilimandscharo, Aconcagua, Denali=McKinley, Ätna, Vesuv, Fuji, Olymp, Ararat, Elbrus, Himalaya
+Alpen, Anden, Rocky Mountains=Rockies, Pyrenäen, Karpaten, Kaukasus, Harz, Schwarzwald, Eifel, Erzgebirge, Taunus, Spessart
+Rhön, Odenwald, Bayerischer Wald, Fichtelgebirge, Thüringer Wald, Sauerland, Hunsrück, Westerwald, Vogesen, Jura, Apennin
+Dolomiten, Tatra, Balkan, Ural, Altai, Karakorum, Hindukusch, Pamir, Tienschan, Mount Kenya, Piz Bernina, Dufourspitze
+Triglav, Mulhacén, Teide, Hochkönig, Dachstein, Wildspitze, Ortler, Säntis, Pilatus, Rigi, Titlis, Schneekoppe, Kyffhäuser
+Wasserkuppe, Kahler Asten, Großer Arber, Inselsberg, Belchen, Hornisgrinde, Kandel, Schauinsland, Hochgrat, Nebelhorn
+Herzogstand, Wendelstein, Karwendel, Wetterstein, Allgäuer Alpen, Berchtesgadener Alpen, Zillertaler Alpen, Ötztaler Alpen
+
+@weltall | Weltall | einen Himmelskörper oder ein Sternbild
+Sonne, Mond, Erde, Merkur, Venus, Mars, Jupiter, Saturn, Uranus, Neptun, Pluto, Ceres, Eris, Haumea, Makemake, Io, Europa
+Ganymed, Kallisto, Titan, Enceladus, Triton, Phobos, Deimos, Charon, Sirius, Polarstern, Wega, Beteigeuze, Rigel, Aldebaran
+Antares, Proxima Centauri, Alpha Centauri, Arktur, Kapella, Deneb, Atair, Komet, Halleyscher Komet=Halley, Asteroid, Meteor
+Meteorit, Planet, Stern, Zwergplanet, Galaxie, Milchstraße, Andromeda, Nebel, Quasar, Pulsar, Schwarzes Loch, Supernova
+Exoplanet, Neutronenstern, Roter Riese, Weißer Zwerg, Orion, Großer Bär=Großer Wagen, Kleiner Bär=Kleiner Wagen, Kassiopeia
+Schwan, Leier, Adler, Skorpion, Schütze, Steinbock, Wassermann, Fische, Widder, Stier, Zwillinge, Krebs, Löwe, Jungfrau, Waage
+Pegasus, Perseus, Drache, Herkules, Kreuz des Südens, Zentaur, Eridanus, Phönix, Pfau, Tukan, Fuhrmann, Bootes, Giraffe
+Mimas, Dione, Rhea, Iapetus, Oberon, Titania, Umbriel, Ariel, Miranda, Nereide, Halbmond, Vollmond, Neumond, Plejaden
